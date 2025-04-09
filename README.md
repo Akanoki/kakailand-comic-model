@@ -61,7 +61,7 @@ pip install gradio-image-prompter
 
 ### Model Download
 
-Download our DiffSensei model from [huggingface](https://huggingface.co/jianzongwu/DiffSensei) and place it in the `checkpoints` folder like this:
+Download our DiffSensei model from [Hugging Face](https://huggingface.co/jianzongwu/DiffSensei) and place it in the `checkpoints` folder like this:
 
 If you plan not to use the MLLM component, you can download the model without the MLLM component and use the `gradio_wo_mllm.py` to produce your results.
 
@@ -104,7 +104,7 @@ Please be patient. Try more prompts, characters, and random seeds, and download 
 For license issues, we cannot directly share the images. Instead, we provide the manga image urls (in MangaDex) and annotations of our MangaZero dataset.
 Note that the released version of MangaZero is about 3/4 of the full dataset used for training. The missing images is because some urls are not available. For similar usage for manga data, we strongly encourage everyone who is interested to collect their dataset freely from MangaDex, following the instruction of [MangaDex API](https://api.mangadex.org/docs/).
 
-Please download MangaZero from [Huggingface](https://huggingface.co/datasets/jianzongwu/MangaZero).
+Please download MangaZero from [Hugging Face](https://huggingface.co/datasets/jianzongwu/MangaZero).
 
 After downloading the annotation file, please place the annotation file in `data/mangazero/annotations.json` and run `scripts/dataset/download_mangazero.py` to download and organize the images.
 
